@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Security Warning</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #050505;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 550px;
+    background: linear-gradient(145deg, #151515, #080808);
+    border: 1px solid #8b0000;
+    border-radius: 14px;
+    padding: 35px 22px;
+    text-align: center;
+    box-shadow: 0 0 35px #75000055;
+}
+
+.top {
+    color: #ff2929;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+}
+
+.icon {
+    font-size: 65px;
+    color: #ff2020;
+    text-shadow: 0 0 25px red;
+    animation: pulse 1.5s infinite;
+}
+
+h1 {
+    color: #ff3030;
+    font-size: clamp(25px, 6vw, 36px);
+    line-height: 1.3;
+    margin: 25px 0 15px;
+}
+
+.description {
+    color: #aaa;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.line {
+    height: 3px;
+    background: linear-gradient(90deg, transparent, red, transparent);
+    margin: 28px 0;
+}
+
+.status {
+    display: flex;
+    justify-content: space-between;
+    background: #1a1010;
+    border: 1px solid #441111;
+    padding: 15px;
+    margin-top: 12px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+.label {
+    color: #888;
+}
+
+.value {
+    color: #ff4545;
+}
+
+.footer {
+    margin-top: 30px;
+    color: #555;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+@keyframes pulse {
+    50% {
+        opacity: .5;
+        transform: scale(1.06);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="top">SECURITY MONITOR</div>
+
+<div class="icon">⚠</div>
+
+<h1>SUSPICIOUS ACTIVITY DETECTED</h1>
+
+<p class="description">
+Unusual activity was detected during this session.
+</p>
+
+<div class="line"></div>
+
+<div class="status">
+<span class="label">ALERT STATUS</span>
+<span class="value">WARNING</span>
+</div>
+
+<div class="status">
+<span class="label">SECURITY LEVEL</span>
+<span class="value">HIGH</span>
+</div>
+
+<div class="footer">
+CREATED BY SASA
+</div>
+
+</div>
+
+</body>
+</html>
